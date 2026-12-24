@@ -1,0 +1,35 @@
+# El portfolio solo admite documentación y evidencia seleccionada.
+*
+!*/
+!/.gitignore
+!/README.md
+!/validacion.md
+!/producto.md
+
+# Material local y configuraciones privadas
+.git/
+.obsidian*/
+.vscode/
+.idea/
+.env*
+**/vault*/
+**/vaults/
+**/backups/
+**/deploy/
+**/node_modules/
+**/__pycache__/
+**/datos/
+**/data/
+**/privado/
+**/secrets/
+**/build/
+**/dist/
+*.pcap*
+*.ipynb
+*.zip
+*.pem
+*.key
+*.log
+*.sqlite*
+*.csv
+*.json

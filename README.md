@@ -1,8 +1,10 @@
 # Obsedian Desktop
 
-**Extensión modular para Obsidian de escritorio** · Proyecto personal · Diseño de producto y desarrollo asistido por IA
+**Proyecto personal · Diseño de producto y desarrollo asistido por IA**
 
-Al pasar de investigar a planificar un proyecto, cambian los archivos, las herramientas y los accesos que necesito. Diseñé Obsedian Desktop para volver a cada actividad con su propio espacio de trabajo, sin mover las notas de lugar.
+Cuando paso de investigar un tema a planificar un proyecto, tengo que volver a buscar las notas y abrir las herramientas que necesito. Creé **Obsedian Desktop**, una extensión para Obsidian que permite guardar un escritorio para cada actividad y volver a él desde un único menú.
+
+Para definir los requisitos, partí de tres tareas frecuentes. Quería cambiar de actividad, encontrar una nota y reorganizar el espacio sin interrumpir el trabajo. Implementé y probé cada cambio en versiones sucesivas con asistencia de Codex.
 
 ![Escritorio de demostración Atlas con Central Park de fondo, accesos, tareas, paneles translúcidos y reproductor sin conectar](capturas/despues.png)
 
@@ -18,8 +20,6 @@ Al pasar de investigar a planificar un proyecto, cambian los archivos, las herra
 Las capturas muestran la aplicación real en un entorno aislado con notas ficticias del proyecto Atlas. Usé un fondo de Nueva York generado con IA. El reproductor de la portada está sin conectar.
 
 ## Del problema a las funcionalidades
-
-La prioridad fue poder retomar una actividad sin perder el contexto. A partir de ese requisito, organicé el desarrollo en tres recorridos.
 
 ### 1. Elegir un escritorio y encontrar un recurso
 
@@ -47,9 +47,9 @@ La versión 0.10.0 incorpora listas de video locales, copias optimizadas y pausa
 
 ![Prueba de diseño del tocadiscos con un proveedor simulado y una pista ficticia](capturas/spotify-laboratorio.png)
 
-## Desarrollo y alcance
+## Tecnologías y competencias aplicadas
 
-Trabajé de manera iterativa con asistencia de **Codex** para la implementación. El plugin usa **TypeScript** y la API de Obsidian. El gestor local usa **Python**. La edición visual adapta componentes de **Dollhouse**, cuya licencia se conserva en el código del proyecto.
+**Diseño de producto, priorización de funcionalidades y pruebas de software.** El plugin usa **TypeScript** y la API de Obsidian. El gestor local usa **Python**. La edición visual adapta componentes de **Dollhouse**, cuya licencia se conserva en el código del proyecto.
 
 La validación técnica cubre migración, persistencia, recuperación y consumo de recursos. Queda por medir el tiempo necesario para retomar una tarea con usuarios. La eliminación local de fondos de imágenes sigue en evaluación.
 

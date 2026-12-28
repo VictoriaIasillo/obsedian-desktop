@@ -33,3 +33,13 @@
 *.sqlite*
 *.csv
 *.json
+
+# Evidencia revisada
+!/capturas/antes.png
+!/capturas/archivos.png
+!/capturas/capas.png
+!/capturas/despues.png
+!/capturas/edicion.png
+!/capturas/escritorios.png
+!/capturas/fondo.png
+!/capturas/spotify-laboratorio.png
